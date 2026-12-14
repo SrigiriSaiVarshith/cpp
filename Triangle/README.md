@@ -16,3 +16,9 @@ Instead of calculating the exact perpendicular distance from every single pixel 
    * If any sub-area is $\le$ that edge's threshold area, the pixel is close enough to the edge—so we draw it.
 
 Pixels where all three sub-areas exceed their thresholds are left uncolored, cleanly carving out the hollow center. Zero per-pixel divisions, no floating-point overhead, and full control over each edge's width.
+
+
+14/12/26
+Implemented painter's algorithm to sort out the triangles.
+Useful for drawing triangles from rear to front order so that there will be no over-lapping of triangles during image formation.
+Basically we sort the triangles according the the triangle's minimum z value of all the three vertices of the face triangle.
