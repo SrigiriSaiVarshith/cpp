@@ -20,5 +20,13 @@ Pixels where all three sub-areas exceed their thresholds are left uncolored, cle
 
 14/12/26
 Implemented painter's algorithm to sort out the triangles.
+
 Useful for drawing triangles from rear to front order so that there will be no over-lapping of triangles during image formation.
+
 Basically we sort the triangles according the the triangle's minimum z value of all the three vertices of the face triangle.
+
+But if there is involvement of camera movement, then this could be costly.
+
+Use a z-buffer instead.
+
+
